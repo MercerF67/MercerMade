@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7th Day Wellness &amp; Spa | Massage in Alpine, Texas (sample site)</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#231A22;--plum:#33212F;--paper:#F4EEE3;--sand:#E6DBC7;--clay:#B85C38;--clay2:#D9825F;--lav:#D8CDD6;--line:rgba(35,26,34,.2)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 'Hanken Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.serif{font-family:Newsreader,Georgia,serif}
+.wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;margin:0;letter-spacing:-.01em}
+.book{display:inline-block;background:var(--clay);color:#FBF5EC;text-decoration:none;font-weight:600;font-size:16px;padding:15px 26px;border-radius:3px}
+.book:hover{background:#A24F2F}
+.quiet{font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+
+/* header */
+.top{background:var(--plum);color:var(--sand)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:20px;padding-bottom:20px;flex-wrap:wrap}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none;color:var(--sand)}
+.logo b{font:400 34px/1 Newsreader,serif;color:var(--clay2)}
+.logo span{font:400 21px/1 Newsreader,serif}
+.logo i{font-style:italic;opacity:.75}
+.top nav{display:flex;gap:26px;font-size:15px;flex-wrap:wrap;align-items:center}
+.top nav a{text-decoration:none;opacity:.85}
+.top nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.top nav .call{opacity:1;color:var(--clay2);font-weight:600}
+
+/* hero */
+.hero{background:var(--plum);color:var(--sand);overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;align-items:end;min-height:560px;padding-top:40px}
+.hero h1{font-size:clamp(46px,7.4vw,98px);line-height:.98;font-weight:300}
+.hero h1 em{font-style:italic;color:var(--clay2)}
+.hero p.lede{max-width:30em;font-size:19px;color:#CFC3B4;margin:28px 0 34px}
+.hero .actions{display:flex;gap:26px;align-items:center;flex-wrap:wrap;padding-bottom:70px}
+.seven{font:300 clamp(300px,44vw,600px)/.72 Newsreader,serif;color:#47303F;text-align:right;margin-right:-40px;user-select:none;position:relative}
+.seven small{position:absolute;right:56px;bottom:46px;font:italic 400 17px/1.3 Newsreader,serif;color:var(--sand);text-align:right;max-width:11em}
+
+/* tagline strip */
+.strip{border-bottom:1px solid var(--line)}
+.strip .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px;font-size:15px;color:#5C4E57}
+
+/* menu */
+.menu{padding:96px 0 80px}
+.menu .head{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;margin-bottom:54px;align-items:end}
+.menu h2{font-size:clamp(40px,5vw,62px);line-height:1}
+.menu .head p{margin:0;color:#4F434B;max-width:34em}
+.items{display:grid;grid-template-columns:1fr 1fr;column-gap:72px}
+.item{padding:26px 0;border-top:1px solid var(--line)}
+.item .row{display:flex;align-items:baseline;gap:12px}
+.item h3{font-size:27px}
+.item .dots{flex:1;border-bottom:1.5px dotted #A8979F;transform:translateY(-6px)}
+.item .price{font:400 25px Newsreader,serif}
+.item .len{font-size:14px;color:#7A6872;margin:2px 0 8px}
+.item p{margin:0;color:#4F434B;font-size:16px}
+.item .tag{display:inline-block;margin-top:10px;font-size:13.5px;font-weight:600;color:var(--clay)}
+.menu .foot{margin-top:40px;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+
+/* prenatal */
+.mama{background:var(--lav)}
+.mama .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;padding-top:90px;padding-bottom:90px;align-items:center}
+.mama h2{font-size:clamp(36px,4.4vw,54px);line-height:1.04}
+.mama h2 em{color:#6E3F58}
+.mama p{color:#3E2F3A;max-width:32em}
+.mama blockquote{margin:0;font:italic 300 clamp(26px,3vw,36px)/1.25 Newsreader,serif;color:var(--plum);border-left:2px solid #6E3F58;padding-left:28px}
+.mama cite{display:block;margin-top:16px;font:500 14px 'Hanken Grotesk',sans-serif;font-style:normal;color:#5C4555}
+
+/* laura */
+.laura{padding:100px 0}
+.laura .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.photo{aspect-ratio:4/5;background:var(--sand);border:1px solid var(--line);display:flex;align-items:flex-end;padding:20px;font-size:14px;color:#7A6872;position:relative;overflow:hidden}
+.photo:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 22px,rgba(51,33,47,.05) 22px 23px)}
+.photo span{position:relative}
+.laura h2{font-size:clamp(36px,4.4vw,54px);line-height:1.04;margin-bottom:24px}
+.laura p{color:#4F434B;margin:0 0 18px}
+.said{margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
+.said q{font:italic 400 22px/1.4 Newsreader,serif;quotes:"\201C" "\201D"}
+.said .who{display:block;font-size:14px;color:#7A6872;margin-top:8px}
+.stars{color:var(--clay);letter-spacing:2px;font-size:15px}
+
+/* week */
+.week{background:var(--ink);color:var(--sand);padding:96px 0}
+.week h2{font-size:clamp(38px,4.8vw,58px);line-height:1.02;max-width:12em}
+.week h2 em{color:var(--clay2)}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:48px 0 40px}
+.day{border:1px solid rgba(230,219,199,.22);padding:18px 12px 16px;min-height:118px;display:flex;flex-direction:column;justify-content:space-between}
+.day b{font:400 30px Newsreader,serif}
+.day span{font-size:13px;color:#9C8F95}
+.day.open{background:var(--clay);border-color:var(--clay);color:#FBF5EC}
+.day.open span{color:#FBE9DD}
+.day.rest b{font-style:italic}
+.week .info{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px;border-top:1px solid rgba(230,219,199,.2);padding-top:32px}
+.week .info h3{font:600 14px 'Hanken Grotesk',sans-serif;color:var(--clay2);margin-bottom:8px}
+.week .info p{margin:0;color:#CFC3B4}
+.week .info a{color:var(--sand)}
+
+footer{padding:34px 0;font-size:14px;color:#6E6068}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;min-height:0;padding-top:56px}
+  .seven{position:absolute;right:-30px;top:10px;font-size:340px;z-index:0;opacity:.7}
+  .seven small{display:none}
+  .hero .wrap>div:first-child{position:relative;z-index:1}
+  .menu .head,.items,.mama .wrap,.laura .wrap,.week .info{grid-template-columns:1fr}
+  .menu .head{gap:18px}
+  .mama .wrap,.laura .wrap{gap:44px}
+  .days{grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+  .day{min-height:84px;padding:10px 4px;text-align:center}
+  .day b{font-size:20px}.day span{font-size:10.5px}
+  .top nav a:not(.call){display:none}
+}
+</style>
+<style id="mm-bar-style">
+#mm-bar{position:sticky;top:0;z-index:99999;height:40px;box-sizing:border-box;background:#201F2B;color:#EEE0C4;font:500 13px/1 Inter,system-ui,sans-serif;padding:0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;white-space:nowrap}
+#mm-bar .mm-note{overflow:hidden;text-overflow:ellipsis}
+#mm-bar a{color:#F0A83B;text-decoration:none;font-weight:600;flex:none}
+#mm-bar a:hover{text-decoration:underline}
+@media (max-width:560px){#mm-bar .mm-long{display:none}}
+#mm-sample{background:#6b2621;color:#f3e6dc;font:400 13px/1.5 Inter,system-ui,sans-serif;text-align:center;padding:6px 16px}
+html{scroll-padding-top:48px;scroll-behavior:smooth}
+</style>
+</head>
+<body>
+<div id="mm-bar"><span class="mm-note">Sample site by <strong>Mercer Made</strong><span class="mm-long"> &mdash; not this business&rsquo;s official site</span></span><a href="/">&larr; Back to Mercer Made</a></div>
+<div id="mm-sample">Sample design prepared for 7th Day Wellness &amp; Spa — photos and details to be confirmed with the owners.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><b>7th</b><span>Day Wellness <i>&amp; Spa</i></span></a>
+    <nav>
+      <a href="#menu">Massage menu</a>
+      <a href="#prenatal">Prenatal</a>
+      <a href="#laura">About</a>
+      <a href="#hours">Hours</a>
+      <a class="call" href="tel:+18177148580">(817) 714-8580</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Six days for everything else.<br><em>One for you.</em></h1>
+      <p class="lede">Massage therapy in Alpine, Texas. Swedish, prenatal, lymphatic, hot stone and cupping, each session shaped around how your body feels that day.</p>
+      <div class="actions">
+        <a class="book" href="https://www.massagebook.com/business/27210327/booking">Book a massage</a>
+        <a class="quiet" href="#menu">See the menu and prices</a>
+      </div>
+    </div>
+    <div class="seven" aria-hidden="true">7<small>Healing with love.</small></div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <span>Alpine, Texas</span>
+    <span>Open Mondays &amp; Fridays, by appointment</span>
+    <span>HSA / FSA accepted for therapeutic massage</span>
+  </div>
+</div>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="head">
+      <h2>The menu</h2>
+      <p>Every massage is one-on-one and adjusted as we go. Not sure which to pick? Book the Integrated Swedish and tell Laura what's bothering you. She'll take it from there.</p>
+    </div>
+    <div class="items">
+      <div class="item">
+        <div class="row"><h3>Integrated Swedish</h3><span class="dots"></span><span class="price">$115</span></div>
+        <div class="len">60 minutes</div>
+        <p>Long, flowing Swedish strokes, blended with CranioSacral work, reflexology and acupressure where you need them. The best place to start.</p>
+      </div>
+      <div class="item">
+        <div class="row"><h3>Prenatal</h3><span class="dots"></span><span class="price">$120</span></div>
+        <div class="len">60 minutes</div>
+        <p>Massage made for pregnancy, positioned and paced for comfort at any stage, right up to the last weeks.</p>
+      </div>
+      <div class="item">
+        <div class="row"><h3>Lymphatic</h3><span class="dots"></span><span class="price">$130</span></div>
+        <div class="len">60 minutes</div>
+        <p>A very light, rhythmic massage that moves lymph fluid toward the lymph nodes. Gentle enough to fall asleep to, and good for the immune system.</p>
+      </div>
+      <div class="item">
+        <div class="row"><h3>Hot Stone</h3><span class="dots"></span><span class="price">$135</span></div>
+        <div class="len">60 minutes</div>
+        <p>Smooth heated stones work like an extension of the therapist's hands, reaching deeper muscles and easing stubborn tension.</p>
+      </div>
+      <div class="item">
+        <div class="row"><h3>Cupping Therapy</h3><span class="dots"></span><span class="price">$135</span></div>
+        <div class="len">60 minutes</div>
+        <p>A modern take on traditional cupping. Gentle suction lifts and releases tight tissue that pressure alone can't reach.</p>
+      </div>
+      <div class="item">
+        <div class="row"><h3>Therapeutic Massage</h3><span class="dots"></span><span class="price">$140</span></div>
+        <div class="len">50 minutes, plus time for intake and notes</div>
+        <p>Medical massage for muscle and skeletal problems your doctor has diagnosed.</p>
+        <span class="tag">HSA / FSA eligible with a doctor's note or Letter of Medical Necessity</span>
+      </div>
+    </div>
+    <div class="foot">
+      <a class="book" href="https://www.massagebook.com/business/27210327/booking">Book online</a>
+      <span>or call <a class="quiet" href="tel:+18177148580">(817) 714-8580</a></span>
+    </div>
+  </div>
+</section>
+
+<section class="mama" id="prenatal">
+  <div class="wrap">
+    <div>
+      <h2>Expecting? <em>Come as you are, at any week.</em></h2>
+      <p>Pregnancy is hard on the back, hips and feet, and sleep gets harder every month. Prenatal massage is set up for your comfort and safety, with support so you can rest properly on the table.</p>
+      <a class="quiet" href="https://www.massagebook.com/business/27210327/booking">Book a prenatal massage</a>
+    </div>
+    <blockquote>Bailey came in at 39 weeks. Her only regret was not starting sooner.<cite>From Bailey&rsquo;s 5-star MassageBook review</cite></blockquote>
+  </div>
+</section>
+
+<section class="laura" id="laura">
+  <div class="wrap">
+    <div class="photo"><span>Photo of Laura or the treatment room</span></div>
+    <div>
+      <h2>A quiet room and someone who listens.</h2>
+      <p>7th Day Wellness is a small practice, and every session is with Laura. She starts by asking what's going on, whether that's a sore shoulder, a long week or a baby on the way, and plans the massage around your answer.</p>
+      <p>Most sessions mix techniques. A Swedish massage might include some reflexology on the feet or CranioSacral work at the neck, depending on what helps.</p>
+      <div class="said">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <q>Laura made [me] feel at ease because I had never had a full body massage before.</q>
+        <span class="who">Sherry, first-time client</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="week" id="hours">
+  <div class="wrap">
+    <h2>Two days a week, <em>by appointment.</em></h2>
+    <div class="days">
+      <div class="day open"><b>M</b><span>By appt.</span></div>
+      <div class="day"><b>T</b><span>Closed</span></div>
+      <div class="day"><b>W</b><span>Closed</span></div>
+      <div class="day"><b>T</b><span>Closed</span></div>
+      <div class="day open"><b>F</b><span>By appt.</span></div>
+      <div class="day"><b>S</b><span>Closed</span></div>
+      <div class="day rest"><b>S</b><span>Rest</span></div>
+    </div>
+    <div class="info">
+      <div><h3>Book</h3><p>Pick a time on <a href="https://www.massagebook.com/business/27210327/booking">MassageBook</a> in a few taps.</p></div>
+      <div><h3>Call or text</h3><p><a href="tel:+18177148580">(817) 714-8580</a></p></div>
+      <div><h3>Where</h3><p>Alpine, Texas. Call for directions.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>7th Day Wellness LLC · Alpine, Texas</span>
+    <span>Rated 5 out of 5 on MassageBook</span>
+  </div>
+</footer>
+</body>
+</html>
