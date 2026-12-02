@@ -46,6 +46,19 @@
   .steps span{color:var(--ink-soft);font-size:15px}
   .note{background:var(--card);border-left:4px solid var(--amber);border-radius:10px;padding:14px 18px;font-size:15px;color:var(--ink-soft);margin-top:18px}
   .note b{color:var(--ink)}
+  .plans{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;align-items:stretch}
+  .plan{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 22px 24px;box-shadow:0 8px 20px rgba(120,60,20,.08)}
+  .plan h3{font:600 18px Sora,sans-serif;margin-bottom:10px}
+  .plan .price{font:700 40px/1 Sora,sans-serif;letter-spacing:-.02em}
+  .plan .price small{font:500 15px Inter,sans-serif;color:var(--ink-soft);letter-spacing:0}
+  .plan .extra{font-size:13px;color:var(--coral-d);font-weight:600;margin-top:6px;min-height:20px}
+  .plan ul{list-style:none;margin-top:16px;padding-top:16px;border-top:1px solid var(--line);display:grid;gap:9px;font-size:15px}
+  .plan li{display:flex;gap:10px;align-items:flex-start}
+  .plan li:before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:#F7DCCF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.5L13 6.5' fill='none' stroke='%23C94834' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+  .plan li.plus{font-weight:600}
+  .plan li.plus:before{background-color:var(--coral);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.5L13 6.5' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+  .pricenote{margin-top:18px;font-size:14px;color:var(--ink-soft)}
+  .pricenote b{color:var(--ink)}
   .contact{border-top:1px solid var(--line);padding:48px 0 64px}
   .btn{display:inline-block;margin-top:14px;background:var(--coral);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px}
   .btn:hover{background:var(--coral-d)}
@@ -73,7 +86,7 @@
   <div class="intro">
     <p class="eyebrow">Digital marketing for local businesses</p>
     <h1>Your website brings in customers. Marketing brings in more.</h1>
-    <p>Every Mercer Made website comes with SEO built in, so Google can find you from day one. Marketing takes it further and puts you in front of more people. Pick one service or let me handle the whole thing.</p>
+    <p>Every Mercer Made website comes with SEO built in, so search engines like Google and AI assistants can find you from day one. Marketing takes it further and puts you in front of more people.</p>
   </div>
 
   <section>
@@ -91,20 +104,49 @@
     </ul>
   </section>
 
-  <section>
-    <h2>Three ways to start</h2>
-    <p class="sub">Start small and add more as it pays off.</p>
-    <ul class="fields">
-      <li><b>Get Found:</b> Google Business Profile and more reviews</li>
-      <li><b>Stay Active:</b> everything in Get Found, plus social media management</li>
-      <li><b>Grow:</b> everything in Stay Active, plus ad campaigns and monthly reports</li>
+  <section id="pricing">
+    <h2>Plans &amp; pricing</h2>
+    <p class="sub">No big upfront bill. Hosting, updates and SEO are always included, so customers can find you on search engines like Google and in AI assistants.</p>
+    <ul class="plans">
+      <li class="plan">
+        <h3>Website</h3>
+        <p class="price">$100<small>/month</small></p>
+        <p class="extra"></p>
+        <ul>
+          <li>Custom website for your business</li>
+          <li>Hosting &amp; your own domain set up</li>
+          <li>Mobile-friendly, with SEO built in for search engines and AI</li>
+          <li>Text or call me for updates</li>
+        </ul>
+      </li>
+      <li class="plan">
+        <h3>Website + Social</h3>
+        <p class="price">$200<small>/month</small></p>
+        <p class="extra"></p>
+        <ul>
+          <li>Everything in Website</li>
+          <li class="plus">8 social media posts a month, written with the keywords that get your posts seen and help you show up more often on search engines like Google and in AI answers</li>
+          <li class="plus">Google Business Profile kept up to date</li>
+        </ul>
+      </li>
+      <li class="plan">
+        <h3>Website + Social + Ads</h3>
+        <p class="price">$300<small>/month</small></p>
+        <p class="extra">+ your ad budget</p>
+        <ul>
+          <li>Everything in Website + Social</li>
+          <li class="plus">Digital ad campaigns</li>
+          <li class="plus">Monthly results report in plain English</li>
+        </ul>
+      </li>
     </ul>
-    <p class="note"><b>Your ad money goes straight into your advertising budget.</b> You see every dollar spent. My management fee is separate.</p>
+    <p class="pricenote">Your ad budget goes straight to the ad platforms, so you see every dollar spent. My fee is separate.</p>
+    <p class="pricenote"><b>Running a larger campaign?</b> When your ad budget is over $2,000 a month, ad management is billed at 10% of your monthly ad spend in place of the flat ads fee, on top of the $200 Website + Social plan. Bigger campaigns need closer, hands-on management, and this keeps the cost in step with the work.</p>
   </section>
 
   <section class="contact" id="contact">
     <h2>Want more customers?</h2>
-    <p class="sub">Call or text me and we'll figure out what makes sense for your business. Prices are negotiable.</p>
+    <p class="sub">Call or text me and we'll figure out which plan makes sense for your business.</p>
     <a class="btn" href="tel:+19155408410">Call (915) 540-8410</a>
   </section>
 </main>
